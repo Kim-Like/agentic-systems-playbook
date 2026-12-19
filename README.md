@@ -21,6 +21,7 @@ _The agent is not the hard part. The boundary is. Governance is the engineering.
 - **[Sandboxing a tool-enabled subprocess](./governing-agents/sandbox-tool-subprocess)**: When your app spawns an agent subprocess on behalf of an external user, lock it down: isolated HOME, plan/read-only permission mode, an explicit disallowed-tools list, no inherited credentials. **available**
 - **[Let the model explain, let code decide](./governing-agents/explain-dont-decide)**: In high-stakes domains (finance, tax, compliance) the language model reads everything and explains anything but is structurally unable to render a verdict. **available**
 - **[Provenance-weighted decision routing](./governing-agents/provenance-weighted-decision-routing)**: Stop high-confidence hallucinations from outranking low-confidence truth: attach source provenance and trust tiers to every claim an agent processes, propagate the chain through reasoning steps, and route final decisions on aggregated trust instead of raw relevance. **available**
+- **[Audit Agent Side Effects Against a Declared Footprint](./governing-agents/audit-agent-side-effects-against-a-declared-footprint)**: Prevents agents with real filesystem access from leaving unexplained files or over-collecting sensitive data that a tool-call log never shows. **available**
 
 ### Reliability over demos
 _A demo proves it can. Production proves it does, again, on the bad input, at 3am._

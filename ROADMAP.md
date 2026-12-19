@@ -30,6 +30,7 @@ New patterns land about twice a week, on varied days. What follows is direction,
 - **[Let the model explain, let code decide](./governing-agents/explain-dont-decide)**
 - **[Provenance-weighted decision routing](./governing-agents/provenance-weighted-decision-routing)**
 - **[One-Shot Prompt Assembly](./reliability/one-shot-prompt-assembly)**
+- **[Audit Agent Side Effects Against a Declared Footprint](./governing-agents/audit-agent-side-effects-against-a-declared-footprint)**
 
 ## Coming
 
